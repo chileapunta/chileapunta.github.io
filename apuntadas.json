@@ -37,8 +37,27 @@
       "imagen": "ruta7-002.jpg",
       "fuente": "https://flic.kr/p/2sa7mSu",
       "creditos": "Rodrigo Sáenz / Comunicaciones MOP"
+    },
+    {
+      "id": "CL-0003",
+      "autoridad": "Alberto Undurraga",
+      "cargo": "Ministro de Obras Públicas",
+      "gobierno": "Bachelet II",
+      "region": "Metropolitana",
+      "anio": 2017,
+      "fecha": "2017 (fecha por confirmar)",
+      "proyecto": "Mejoramiento vial Nudo Quilicura",
+      "categoria": "Apuntado con mano en jarra",
+      "tecnica": "Mano extendida con apoyo en cintura",
+      "soporte": "Plano sobre atril",
+      "descripcion": "Presentación de las obras de mejoramiento vial del Nudo Quilicura, con casco y chaleco reflectante.",
+      "comentario": "Una mano sobre el proyecto y la otra en posición de supervisión.",
+      "imagen": "undurraga-003.jpg",
+      "fuente": "https://concesiones.mop.gob.cl/ministro-undurraga-encabezo-inicio-de-primeras-obras-de-mejoramiento-vial-en-el-nudo-quilicura/",
+      "creditos": "Dirección General de Concesiones - MOP"
     }
   ]
 }
+
 
 
