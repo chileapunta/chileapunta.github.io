@@ -294,6 +294,39 @@
         "nota": "Fotografía difundida por InduAmbiente sin autor individual ni licencia identificados. Copia incorporada por excepción editorial expresa, sujeta a revisión y retiro si corresponde.",
         "copia_en_revision_excepcional": true
       }
+    },
+    {
+      "id": "CL-0010",
+      "autoridad": "Gabriel Boric",
+      "autor_confirmado": false,
+      "cargo": "Presidente de la República (a la fecha del registro; expresidente)",
+      "gobierno": "Boric",
+      "region": "Metropolitana",
+      "anio": 2024,
+      "fecha": "05/09/2024 (fecha de la actividad según Presidencia)",
+      "proyecto": "Inauguración de la primera etapa del Parque Intercomunal Brasil, La Granja",
+      "categoria": "Apuntado delegado",
+      "titulo": "Apuntado delegado con supervisión presidencial",
+      "tecnica": "Apuntado delegado con mano en jarra",
+      "soporte": "Plano del Parque Intercomunal Brasil sobre atril",
+      "postura": "Observación del plano con una mano en la cintura",
+      "equipamiento": "Panel cartográfico sobre atril",
+      "modalidad": "Supervisión presidencial de un gesto ejecutado por otra persona",
+      "descripcion": "Durante la inauguración de la primera etapa del Parque Intercomunal Brasil, Gabriel Boric observa una lámina del proyecto con una mano apoyada en la cintura, mientras otro participante señala el plano.",
+      "nota_verificacion": "La actividad y su fecha están documentadas por Presidencia. La fotografía corresponde a una copia de pantalla aportada por el usuario, recortada para eliminar los márgenes de la interfaz. Boric es observador, no ejecutor del gesto; la identidad de quien señala no está confirmada.",
+      "analisis": "El Departamento Nacional de Apuntología registra una modalidad de división del trabajo gestual: un participante indica el punto de interés y la autoridad presidencial supervisa con mano en jarra. Se trata de una clasificación humorística de la composición fotográfica, no de una evaluación del proyecto.",
+      "comentario": "El equipo aporta el dedo. La autoridad presidencial, la mano en jarra. División del trabajo al más alto nivel.",
+      "imagen": "boric-parque-brasil-010.jpg",
+      "fuente": "https://prensa.presidencia.cl/comunicado.aspx?id=289629",
+      "fuente_fecha": "https://prensa.presidencia.cl/fotonoticia.aspx?id=289629",
+      "creditos": "Dirección de Prensa, Presidencia de la República de Chile (autor individual no identificado)",
+      "derechos": {
+        "estado": "verificada",
+        "licencia": "Permiso de reproducción sin alteraciones y con cita de la fuente, según condiciones generales de Prensa Presidencia",
+        "url_licencia": "https://prensa.presidencia.cl/fotografias.aspx?page=159",
+        "fecha_revision": "2026-12-30",
+        "nota": "Prensa Presidencia permite reproducir sus contenidos sin alteraciones y citando la fuente. La copia aportada conserva el contenido fotográfico visible; solo se eliminaron los márgenes externos de la captura. No se dispone del archivo original ni de sus metadatos."
+      }
     }
   ]
 }
