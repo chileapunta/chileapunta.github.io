@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "destacada": "CL-0003",
   "apuntadas": [
     {
@@ -25,7 +25,14 @@
       "comentario": "Cuando la emergencia requiere algo más que un dedo, se despliega la mano completa.",
       "imagen": "kast-001.jpg",
       "fuente": "https://x.com/PresidenteKast/status/2138050032511189094",
-      "creditos": "Publicación de @PresidenteKast en X"
+      "creditos": "Publicación de @PresidenteKast en X",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-30",
+        "nota": "La ficha enlaza a la publicación en X. No fue posible verificar licencia ni autor de la fotografía.",
+        "imagen_preexistente_en_revision": true
+      }
     },
     {
       "id": "CL-0002",
@@ -49,7 +56,14 @@
       "comentario": "Coordinación interministerial con precisión digital. Literalmente digital.",
       "imagen": "ruta7-002.jpg",
       "fuente": "https://flic.kr/p/2sa7mSu",
-      "creditos": "Rodrigo Sáenz / Comunicaciones MOP"
+      "creditos": "Rodrigo Sáenz / Comunicaciones MOP",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-30",
+        "nota": "Crédito consignado en la publicación aportada por el usuario; no fue posible verificar la licencia de la ficha de Flickr.",
+        "imagen_preexistente_en_revision": true
+      }
     },
     {
       "id": "CL-0003",
@@ -59,7 +73,7 @@
       "gobierno": "Bachelet II",
       "region": "Metropolitana",
       "anio": 2017,
-      "fecha": "2017 (fecha por confirmar)",
+      "fecha": "23/10/2017 (fecha de la noticia)",
       "proyecto": "Mejoramiento vial Nudo Quilicura",
       "categoria": "Apuntado vial clásico",
       "titulo": "Apuntado clásico con mano en jarra",
@@ -69,12 +83,20 @@
       "equipamiento": "Casco, chaleco reflectante y atril",
       "modalidad": "Apuntado con mano en jarra",
       "descripcion": "Presentación de las obras de mejoramiento vial del Nudo Quilicura. Undurraga posa junto al plano con casco y chaleco reflectante.",
-      "nota_verificacion": "Fecha exacta por confirmar.",
+      "nota_verificacion": "La fecha corresponde a la noticia sobre las obras; no se dispone de metadatos de captura.",
       "analisis": "Ejemplar de apuntado vial clásico en su variante con mano en jarra. Mientras una mano despliega su capacidad de señalamiento sobre el plano, la contraria descansa sobre la cintura y aporta estabilidad a la estructura ministerial. La combinación de atril y equipamiento de faena consolida una composición de alto valor apuntológico.",
       "comentario": "Una mano sobre el proyecto y la otra en posición de supervisión.",
       "imagen": "undurraga-003.jpg",
       "fuente": "https://concesiones.mop.gob.cl/ministro-undurraga-encabezo-inicio-de-primeras-obras-de-mejoramiento-vial-en-el-nudo-quilicura/",
-      "creditos": "Dirección General de Concesiones - MOP"
+      "creditos": "Dirección General de Concesiones - MOP",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-30",
+        "nota": "Se comprobó la publicación oficial de la Dirección General de Concesiones; no se encontró una licencia explícita de reutilización de esta fotografía.",
+        "imagen_preexistente_en_revision": true
+      },
+      "fuente_fecha": "https://portal.ondac.com/601/w3-article-115865.html"
     },
     {
       "id": "CL-0004",
@@ -85,8 +107,8 @@
       "gobierno": "Boric",
       "region": "Metropolitana",
       "anio": 2024,
-      "fecha": "Junio de 2024 (por confirmar)",
-      "proyecto": "Infraestructura policial PDI",
+      "fecha": "25/06/2024 (fecha de la noticia)",
+      "proyecto": "Nuevo cuartel de la PDI en Quilicura",
       "categoria": "Apuntado delegado",
       "titulo": "Apuntado con observación presidencial",
       "tecnica": "Índice horizontal",
@@ -94,13 +116,20 @@
       "postura": "Brazo extendido y observación",
       "equipamiento": "Cascos de seguridad",
       "modalidad": "Apuntado delegado",
-      "descripcion": "La ministra Jessica López señala una lámina mientras el presidente Gabriel Boric observa. Actividad asociada a infraestructura policial.",
-      "nota_verificacion": "Fecha exacta, contexto específico y crédito fotográfico por confirmar con la fuente.",
+      "descripcion": "La ministra Jessica López señala una lámina mientras el presidente Gabriel Boric observa. La publicación oficial documenta la ceremonia de primera piedra del cuartel de la PDI de Quilicura.",
+      "nota_verificacion": "La noticia oficial está fechada el 25/06/2024. El crédito fotográfico y los metadatos de captura siguen pendientes.",
       "analisis": "Interesante caso de división institucional del trabajo: la ministra ejecuta la fase gestual del procedimiento mientras el presidente desarrolla labores de observación cartográfica. La sincronización de ambos roles permite documentar el apuntado delegado en su variante presidencial. La operación se desarrolla con casco, elemento recurrente del apuntado a terreno.",
       "comentario": "La ministra aporta el dedo. El presidente, la observación. El casco es transversal.",
       "imagen": "lopez-boric-004.jpg",
       "fuente": "https://www.mop.gob.cl/presidente-boric-encabezo-ceremonia-de-primera-piedra-de-nuevo-cuartel-de-la-pdi/",
-      "creditos": "Ministerio de Obras Públicas (por confirmar)"
+      "creditos": "Ministerio de Obras Públicas (por confirmar)",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-30",
+        "nota": "La nota oficial identifica la actividad y fecha de publicación; el autor y la licencia de la fotografía siguen sin verificarse.",
+        "imagen_preexistente_en_revision": true
+      }
     }
   ]
 }
