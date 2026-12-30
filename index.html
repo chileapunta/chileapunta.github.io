@@ -1,125 +1,121 @@
-
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CL">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ChileApunta | Archivo Nacional de Apuntadas</title>
+<meta name="description" content="ChileApunta: archivo satírico e independiente del gesto de apuntar mapas, planos y maquetas en Chile.">
+<meta name="theme-color" content="#142c43">
+<title>ChileApunta | Archivo Nacional de Apuntología</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#f4f5f7;color:#172b42;font-family:Arial,sans-serif}
-header{background:#142b45;color:white;padding:24px}
-.bandera{display:flex;width:100px;height:6px}
-.azul{background:#0055a4;width:50%}
-.rojo{background:#e53935;width:50%}
-.logo{font-size:32px;font-weight:900;margin-top:15px}
-.subtitulo{font-size:12px;letter-spacing:2px;margin-top:8px}
-.hero{padding:45px 24px;background:white;border-bottom:1px solid #ddd}
-h1{font-size:38px;line-height:1.1;margin:0 0 20px}
-p{line-height:1.6}
-.etiqueta{color:#b22c32;font-size:12px;font-weight:bold;letter-spacing:2px}
-main{max-width:1100px;margin:auto;padding:24px}
-.grilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.tarjeta{background:white;border:1px solid #ddd;border-radius:5px;padding:24px}
-.numero{font-size:36px;font-weight:bold}
-.boton{display:inline-block;background:#142b45;color:white;padding:14px 22px;text-decoration:none;border-radius:4px}
-footer{background:#142b45;color:white;padding:30px 24px;font-size:13px}
-.foto{width:100%;height:auto;display:block;border-radius:5px}
-.registro{background:white;border:1px solid #ddd;border-radius:5px;overflow:hidden;margin-bottom:24px}
-.contenido{padding:24px}
-.ficha{background:#f4f5f7;padding:15px;border-radius:4px;font-size:14px}
-.fuente{font-size:13px;color:#0055a4}
-.comentario{border-left:4px solid #b22c32;padding-left:15px;font-style:italic}
+:root{--marino:#142c43;--azul:#17466b;--rojo:#b73536;--tinta:#192c3e;--gris:#52616c;--papel:#f5f2eb;--blanco:#fff;--linea:#dddcd2;--suave:#eaf0f3;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;color:var(--tinta);background:var(--papel);font-family:Arial,Helvetica,sans-serif;line-height:1.55}a{color:var(--azul)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d18839;outline-offset:3px}img{max-width:100%;height:auto}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.12}h2{font-size:clamp(26px,4vw,37px);letter-spacing:-.8px}h3{font-size:23px;letter-spacing:-.3px}p{margin:.65rem 0}small{font-size:12px}.wrap{width:min(var(--max),100% - 40px);margin-inline:auto}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:12px;top:12px;background:white;padding:12px;z-index:10}.bandera{height:5px;background:linear-gradient(90deg,#15568a 0 34%,#fff 34% 67%,#b73536 67%)}header{background:var(--marino);color:white}.masthead{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:18px 0;flex-wrap:wrap}.marca{color:white;text-decoration:none;font-size:32px;font-weight:900;line-height:1;letter-spacing:-1.6px}.marca span{color:#f5a8a2}.submarca{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:#cfdae2;margin-top:7px}.nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.nav a{color:white;font-size:13px;font-weight:700;text-decoration:none}.nav a:hover{text-decoration:underline}.hero{padding:52px 0 36px;background:var(--blanco);border-bottom:1px solid var(--linea)}.hero-layout{display:grid;grid-template-columns:minmax(0,1.07fr) minmax(0,.93fr);align-items:center;gap:44px}.eyebrow{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1.8px;color:var(--rojo)}h1{font-size:clamp(43px,6vw,77px);font-weight:900;letter-spacing:-3px;margin:12px 0 20px;line-height:.99}h1 em{font-style:normal;color:var(--rojo)}.hero p{font-size:18px;max-width:630px;color:var(--gris)}.hero .lema{font-size:14px;font-weight:bold;color:var(--tinta);margin:18px 0 22px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border:1px solid var(--marino);background:var(--marino);color:white;text-decoration:none;font-weight:700;font-size:14px;border-radius:5px;cursor:pointer}.btn:hover{background:#20486b}.btn.secundario{background:white;color:var(--marino);border-color:#bec9cf}.btn.secundario:hover{background:#eaf0f3}.feature{border:1px solid var(--linea);background:var(--papel);border-radius:8px;overflow:hidden}.feature img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;background:#e5e8e9}.feature-text{padding:17px 20px}.feature-text h2{font-size:24px;letter-spacing:-.5px;margin:5px 0 8px}.feature-text p{font-size:14px;line-height:1.45;color:var(--gris);margin:0}.feature-text a{font-size:13px;font-weight:bold;display:inline-block;margin-top:10px}.section{padding:42px 0;border-bottom:1px solid var(--linea)}.section-intro{color:var(--gris);max-width:750px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0 10px}.stat{padding:19px 16px;background:white;border:1px solid var(--linea);border-radius:6px}.stat-value{font-size:36px;font-weight:900;color:var(--marino);line-height:1.05;font-variant-numeric:tabular-nums}.stat-label{font-size:13px;color:var(--gris);margin-top:8px}.nota{font-size:12px;color:var(--gris)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}.controls{background:white;border:1px solid var(--linea);border-radius:6px;padding:16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0 12px}.field{display:flex;flex-direction:column;gap:5px;min-width:0}.field-search{grid-column:span 3}.field label{font-size:12px;font-weight:bold;color:var(--gris)}input,select{width:100%;min-height:44px;padding:10px 12px;font:inherit;font-size:14px;color:var(--tinta);background:#fff;border:1px solid #bfc8cf;border-radius:4px}.control-end{display:flex;align-items:end}.control-end .btn{width:100%}.results-meta{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:16px 0;color:var(--gris);font-size:13px}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}.entry{background:white;border:1px solid var(--linea);border-radius:7px;overflow:hidden;scroll-margin-top:16px}.entry-photo{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;background:#e1e6e9}.photo-credit{padding:9px 18px;font-size:11px;line-height:1.35;background:#f1f4f4;color:var(--gris);border-bottom:1px solid var(--linea)}.entry-body{padding:22px}.entry-meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:11px;font-weight:800;letter-spacing:.7px;color:var(--rojo);text-transform:uppercase;margin-bottom:10px}.entry-title{font-size:27px;letter-spacing:-.5px;margin-bottom:10px}.entry-person{font-weight:800;font-size:17px;margin:0}.entry-role,.entry-context{color:var(--gris);font-size:14px;margin:2px 0}.entry-context{margin:10px 0 16px}.status{font-size:12px;padding:8px 10px;background:#fff5e4;border-left:3px solid #bc812c;margin:11px 0;color:#6c4925}.subhead{font-size:12px;text-transform:uppercase;letter-spacing:1.15px;font-weight:800;margin:18px 0 9px;color:var(--marino)}.ficha{display:grid;grid-template-columns:1fr 1fr;margin:0;border-top:1px solid var(--linea);border-left:1px solid var(--linea)}.ficha div{padding:10px;border-right:1px solid var(--linea);border-bottom:1px solid var(--linea);min-width:0}.ficha dt{color:var(--gris);font-size:11px;font-weight:bold;margin-bottom:3px}.ficha dd{margin:0;font-size:14px;line-height:1.35;font-weight:700;overflow-wrap:anywhere}.satira{background:#f7f0e2;border-left:4px solid var(--rojo);padding:13px 14px;margin-top:17px}.satira .subhead{margin:0 0 7px;color:#923236;font-size:10px}.satira p{font-size:15px;margin:0;line-height:1.57}.satira .remate{display:block;border-top:1px solid #e4d5be;padding-top:10px;margin-top:10px;font-weight:700;font-size:14px;color:var(--marino)}.source{display:block;margin-top:17px;font-weight:700;font-size:13px}.empty{grid-column:1/-1;background:white;border:1px dashed var(--linea);padding:30px;color:var(--gris);border-radius:7px}.observatorio{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}.panel{background:white;border:1px solid var(--linea);border-radius:7px;padding:20px;min-width:0}.panel h3{font-size:20px;margin-bottom:12px}.bar-row{margin-top:12px}.bar-label{display:flex;justify-content:space-between;gap:10px;align-items:start;font-size:14px;margin-bottom:5px}.bar-track{height:8px;border-radius:100px;overflow:hidden;background:#e6e9e9}.bar-fill{height:100%;background:var(--azul);border-radius:100px}.ranking{list-style:none;padding:0;margin:0}.ranking li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--linea);font-size:14px}.ranking li:last-child{border-bottom:0}.glosario{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 0}.glosario div{border-top:3px solid var(--rojo);padding:16px;background:white;border-radius:0 0 5px 5px}.glosario dt{font-weight:800;font-size:17px}.glosario dd{margin:5px 0 0;color:var(--gris);font-size:14px}.colabora{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.colabora p{max-width:700px}.footer{background:var(--marino);color:#d7e0e8;padding:28px 0}.footer-grid{display:flex;gap:36px;justify-content:space-between;flex-wrap:wrap}.footer h3{color:white}.footer p{font-size:13px;max-width:760px}.footer a{color:white}.notice{border:1px solid var(--linea);padding:20px;background:white;margin:20px 0;border-radius:6px}.hidden{display:none!important}
+@media(max-width:810px){.hero-layout{grid-template-columns:1fr;gap:25px}.hero{padding:33px 0 26px}.hero .feature{max-width:590px}.hero p{font-size:16px}.nav{gap:14px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.field-search{grid-column:1/-1}.glosario{grid-template-columns:repeat(2,minmax(0,1fr))}.entry-body{padding:17px}.entry-title{font-size:24px}}
+@media(max-width:600px){.wrap{width:calc(100% - 28px)}.masthead{padding:16px 0;gap:14px}.marca{font-size:30px}.nav{width:100%;gap:16px}.nav a{font-size:12px}.section{padding:31px 0}.gallery,.observatorio{grid-template-columns:1fr}.controls{padding:12px;gap:10px}.stats{gap:8px}.stat{padding:15px 13px}.stat-value{font-size:31px}.entry-title{font-size:25px}.glosario{grid-template-columns:1fr}.feature-text{padding:14px 15px}.feature-text h2{font-size:22px}h1{letter-spacing:-2px}.footer-grid{gap:16px}.results-meta{font-size:12px}.btn{padding:10px 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<a class="skip" href="#archivo">Saltar al archivo</a>
 <header>
-<div class="bandera">
-<div class="azul"></div>
-<div class="rojo"></div>
+<div class="bandera"></div>
+<div class="wrap masthead">
+<div><a href="#" class="marca">ChileApunta<span>.</span></a><div class="submarca">Archivo Nacional de Apuntología</div></div>
+<nav class="nav" aria-label="Navegación principal"><a href="#archivo">Archivo</a><a href="#observatorio">Observatorio</a><a href="#glosario">Manual</a><a href="#colabora">Colabora</a></nav>
 </div>
-<div class="logo">ChileApunta.</div>
-<div class="subtitulo">ARCHIVO NACIONAL DE APUNTADAS</div>
 </header>
 
 <section class="hero">
-<p class="etiqueta">PATRIMONIO FOTOGRÁFICO NACIONAL</p>
-<h1>Chile avanza.<br>Al menos en el plano.</h1>
-<p>El primer archivo dedicado a documentar a nuestras autoridades apuntando mapas, planos y maquetas.</p>
-<p><strong>Todos los gobiernos. Todas las regiones. Todos los planos.</strong></p>
-<a class="boton" href="#archivo">Explorar el archivo</a>
+<div class="wrap hero-layout">
+<div>
+<p class="eyebrow">Departamento Nacional de Apuntología</p>
+<h1>Chile avanza.<br><em>Al menos en el plano.</em></h1>
+<p>El archivo satírico dedicado a estudiar el noble arte de nuestras autoridades de señalar mapas, planos y maquetas.</p>
+<p class="lema">Todos los gobiernos. Todas las regiones. Todos los planos.</p>
+<a class="btn" href="#archivo">Explorar las apuntadas</a>
+</div>
+<div id="destacada" class="feature hidden" aria-label="Apuntada destacada"></div>
+</div>
 </section>
 
 <main>
-<h2>Chile en cifras</h2>
-<div class="grilla">
-<div class="tarjeta">
-<div class="numero">16</div>
-Regiones por apuntar
+<section class="section" aria-labelledby="cifras-titulo">
+<div class="wrap">
+<h2 id="cifras-titulo">El apuntado nacional en cifras</h2>
+<div class="stats">
+<div class="stat"><div id="total" class="stat-value">–</div><div class="stat-label">Apuntadas registradas</div></div>
+<div class="stat"><div id="gobiernos" class="stat-value">–</div><div class="stat-label">Gobiernos representados</div></div>
+<div class="stat"><div id="regiones" class="stat-value">–</div><div class="stat-label">Regiones registradas</div></div>
+<div class="stat"><div id="tecnicas" class="stat-value">–</div><div class="stat-label">Técnicas documentadas</div></div>
 </div>
-<div class="tarjeta">
-<div class="numero">1</div>
-Apuntadas registradas
+<p class="nota">Cifras del archivo, no una estimación de todo el apuntado nacional.</p>
 </div>
-<div class="tarjeta">
-<div class="numero">∞</div>
-Potencial de apuntadas
+</section>
+
+<section id="archivo" class="section" aria-labelledby="archivo-titulo">
+<div class="wrap">
+<h2 id="archivo-titulo">Archivo nacional de apuntadas</h2>
+<p class="section-intro">Cada registro combina antecedentes documentales con una clasificación gestual y un análisis satírico del Departamento Nacional de Apuntología.</p>
+<div id="controles" class="controls hidden">
+<div class="field field-search"><label for="buscar">Buscar en el archivo</label><input id="buscar" type="search" placeholder="Autoridad, proyecto o técnica…" autocomplete="off"></div>
+<div class="control-end"><button type="button" id="limpiar" class="btn secundario">Limpiar filtros</button></div>
+<div class="field"><label for="f-gobierno">Gobierno</label><select id="f-gobierno"><option value="">Todos</option></select></div>
+<div class="field"><label for="f-region">Región</label><select id="f-region"><option value="">Todas</option></select></div>
+<div class="field"><label for="f-anio">Año</label><select id="f-anio"><option value="">Todos</option></select></div>
+<div class="field"><label for="f-tecnica">Técnica</label><select id="f-tecnica"><option value="">Todas</option></select></div>
+<div class="field"><label for="orden">Orden</label><select id="orden"><option value="registro">Últimos ingresos</option><option value="antiguo">Primeros ingresos</option><option value="anio">Año más reciente</option></select></div>
 </div>
+<div class="results-meta"><span id="resultado" role="status" aria-live="polite">Cargando archivo…</span></div>
+<div id="resultados" class="gallery"><p class="notice">Cargando los registros de ChileApunta…</p></div>
+<noscript><p class="notice">Activa JavaScript para consultar la galería interactiva.</p></noscript>
 </div>
+</section>
 
-<section id="archivo">
-<h2>Archivo nacional</h2>
-
-<article class="registro">
-<img class="foto" src="kast-001.jpg" alt="Mano extendida sobre un mapa durante una reunión de emergencia">
-<div class="contenido">
-
-<p class="etiqueta">REGISTRO N.º 0001 · PRESIDENCIA</p>
-
-<h2>Apuntado presidencial de emergencia</h2>
-
-<p>En el contexto de una reunión del Comité de Emergencia por la contingencia ambiental en Los Bronces, la cuenta del Presidente José Antonio Kast publica una fotografía de una mano extendida sobre un mapa.</p>
-
-<div class="ficha">
-<strong>Autoridad asociada:</strong> José Antonio Kast<br>
-<strong>Cargo:</strong> Presidente de la República<br>
-<strong>Fecha de publicación:</strong> 29/12/2026<br>
-<strong>Región asociada:</strong> Metropolitana<br>
-<strong>Modalidad:</strong> Mano extendida<br>
-<strong>Soporte:</strong> Mapa impreso<br>
-<strong>Categoría:</strong> Emergencia ambiental
-</div>
-
-<p class="comentario">Cuando la emergencia requiere algo más que un dedo, se despliega la mano completa.</p>
-
-<a class="fuente" href="https://x.com/PresidenteKast/status/2138050032511189094" target="_blank" rel="noopener noreferrer">Ver publicación original en X</a>
-
-</div>
-</article>
-
-<div class="grilla">
-<div class="tarjeta">
-<h3>Ranking nacional</h3>
-<p>¿Quién apunta más en Chile?</p>
-<p class="etiqueta">PRÓXIMAMENTE</p>
-</div>
-<div class="tarjeta">
-<h3>Archivo histórico</h3>
-<p>Gobiernos pasan. Los planos permanecen.</p>
-<p class="etiqueta">EN CONSTRUCCIÓN</p>
+<section id="observatorio" class="section" aria-labelledby="observatorio-titulo">
+<div class="wrap">
+<h2 id="observatorio-titulo">Observatorio Nacional del Apuntado</h2>
+<p class="section-intro">Seguimiento estadístico de las fotografías incorporadas al archivo. No mide desempeño, productividad ni frecuencia real de apuntado.</p>
+<div class="observatorio">
+<div class="panel"><h3>Ranking de apuntadores identificados</h3><ol id="ranking" class="ranking"></ol><p id="ranking-nota" class="nota">Cargando datos…</p></div>
+<div class="panel"><h3>Apuntadas por gobierno</h3><div id="por-gobierno"></div></div>
+<div class="panel"><h3>Apuntadas por técnica</h3><div id="por-tecnica"></div></div>
+<div class="panel"><h3>Apuntadas por región</h3><div id="por-region"></div></div>
 </div>
 </div>
 </section>
 
-<h2>Colabora con el archivo</h2>
-<p>¿Encontraste una autoridad apuntando un plano? Envíanos la fotografía y su fuente original.</p>
-<a class="boton" href="mailto:chileapunta@gmail.com">Enviar una apuntada</a>
+<section id="glosario" class="section" aria-labelledby="glosario-titulo">
+<div class="wrap">
+<p class="eyebrow">Manual de Apuntología Aplicada</p>
+<h2 id="glosario-titulo">Glosario apuntológico</h2>
+<p class="section-intro">Clasificación ficticia para la adecuada catalogación del gesto cartográfico institucional.</p>
+<dl class="glosario">
+<div><dt>Apuntado de cobertura</dt><dd>Palma extendida para abarcar superficies que desbordan la capacidad del dedo índice.</dd></div>
+<div><dt>Apuntado de precisión</dt><dd>Índice concentrado en un punto. Precisión digital en su sentido más literal.</dd></div>
+<div><dt>Apuntado con mano en jarra</dt><dd>Una mano indica el proyecto; la otra mantiene la estabilidad postural.</dd></div>
+<div><dt>Apuntado delegado</dt><dd>Una autoridad ejecuta el gesto; otra observa el procedimiento.</dd></div>
+<div><dt>Apuntado coral</dt><dd>Convergencia de dos o más extremidades superiores sobre un mismo soporte.</dd></div>
+<div><dt>Apuntado instrumental</dt><dd>Extensión del alcance mediante lápices, reglas, punteros u otro equipamiento.</dd></div>
+<div><dt>Apuntado preventivo</dt><dd>Acto de señalar una obra antes de que exista materialmente.</dd></div>
+<div><dt>Apuntado retrospectivo</dt><dd>Señalamiento de una obra cuya materialización ya puede documentarse.</dd></div>
+<div><dt>Apuntología</dt><dd>Disciplina ficticia dedicada a observar, clasificar y documentar apuntadas.</dd></div>
+</dl>
+</div>
+</section>
+
+<section id="colabora" class="section">
+<div class="wrap colabora">
+<div><h2>Colabora con el archivo</h2><p>¿Encontraste una autoridad apuntando? Envíanos la fotografía, su fuente original y, si la conoces, la licencia de reutilización.</p></div>
+<a class="btn" href="mailto:chileapunta@gmail.com?subject=Nueva%20apuntada%20para%20ChileApunta">Enviar una apuntada</a>
+</div>
+</section>
 </main>
 
-<footer>
-<strong>ChileApunta © 2026</strong>
-<p>Proyecto ciudadano independiente, satírico y no partidista. No corresponde a un organismo oficial del Estado de Chile.</p>
+<footer class="footer">
+<div class="wrap footer-grid">
+<div><h3>ChileApunta.</h3><p>Proyecto ciudadano independiente, satírico y no partidista. No es un organismo del Estado. El Departamento Nacional de Apuntología es ficticio. Las interpretaciones humorísticas no constituyen afirmaciones sobre el desempeño de las autoridades. Los antecedentes pendientes de verificación se identifican en las fichas.</p></div>
+<div><a href="mailto:chileapunta@gmail.com">Contacto y rectificaciones</a><p>© 2026 ChileApunta</p></div>
+</div>
 </footer>
-<script src="app.js"></script>
+<script src="app.js?v=2" defer></script>
 </body>
 </html>
