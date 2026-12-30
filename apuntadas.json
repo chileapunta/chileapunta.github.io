@@ -327,6 +327,40 @@
         "fecha_revision": "2026-12-30",
         "nota": "Prensa Presidencia permite reproducir sus contenidos sin alteraciones y citando la fuente. La copia aportada conserva el contenido fotográfico visible; solo se eliminaron los márgenes externos de la captura. No se dispone del archivo original ni de sus metadatos."
       }
+    },
+    {
+      "id": "CL-0011",
+      "autoridad": "Alfredo Moreno",
+      "acompanante": "Sebastián Piñera (Presidente de la República a la fecha del registro)",
+      "autor_confirmado": true,
+      "cargo": "Ministro de Obras Públicas (a la fecha del registro; exministro)",
+      "gobierno": "Piñera II",
+      "region": "Metropolitana",
+      "anio": 2020,
+      "fecha": "16/08/2020 (fecha de la actividad)",
+      "proyecto": "Presentación del Plan Paso a Paso Chile se Recupera, en las obras de Américo Vespucio Oriente",
+      "categoria": "Apuntado coral",
+      "titulo": "Apuntado de reactivación con doble índice",
+      "tecnica": "Apuntado coral de precisión",
+      "soporte": "Panel de trazados y diseños viales sobre soporte vertical",
+      "postura": "Brazo extendido hacia el plano",
+      "equipamiento": "Casco y mascarilla",
+      "modalidad": "Apuntado ministerial con participación presidencial",
+      "descripcion": "En la presentación del programa de inversiones públicas Chile se Recupera, en instalaciones de AVO1, Alfredo Moreno extiende el brazo hacia el plano junto al entonces presidente Sebastián Piñera. Se ven dos manos orientadas hacia un mismo sector de la lámina.",
+      "nota_verificacion": "Presidencia y la Seremi MOP Metropolitana documentan la actividad del 16 de agosto de 2020. Se registra a Moreno como ejecutor del gesto claramente visible; Piñera figura como acompañante. No se ha identificado al fotógrafo individual.",
+      "analisis": "El Departamento Nacional documenta una convergencia gestual sobre el mismo soporte vial. El casco y la mascarilla integran la indumentaria de una época singular de la apuntología chilena. Clasificación satírica del gesto y no de la inversión pública.",
+      "comentario": "Dos índices, un plano y mascarillas reglamentarias. La reactivación económica también tuvo su protocolo de precisión digital.",
+      "imagen": "pinera-avo-011.png",
+      "fuente": "https://prensa.presidencia.cl/comunicado.aspx?id=164335",
+      "fuente_fecha": "https://metropolitana.mop.gob.cl/presidente-pinera-lanza-inversion-en-obras-publicas-del-plan-paso-a-paso-chile-se-recupera-por-mas-de-us-34-mil-millones-y-que-creara-250-mil-empleos/",
+      "creditos": "Dirección de Prensa, Presidencia de la República de Chile (autor individual no identificado)",
+      "derechos": {
+        "estado": "verificada",
+        "licencia": "Permiso de reproducción sin alteraciones y con cita de la fuente, según condiciones generales de Prensa Presidencia",
+        "url_licencia": "https://prensa.presidencia.cl/fotografias.aspx?page=159",
+        "fecha_revision": "2026-12-30",
+        "nota": "Se conserva sin edición la versión de 653 × 431 píxeles de la fotografía publicada por Presidencia, recuperada del índice de imágenes."
+      }
     }
   ]
 }
