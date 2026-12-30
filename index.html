@@ -1,4 +1,4 @@
- 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -24,6 +24,12 @@ main{max-width:1100px;margin:auto;padding:24px}
 .numero{font-size:36px;font-weight:bold}
 .boton{display:inline-block;background:#142b45;color:white;padding:14px 22px;text-decoration:none;border-radius:4px}
 footer{background:#142b45;color:white;padding:30px 24px;font-size:13px}
+.foto{width:100%;height:auto;display:block;border-radius:5px}
+.registro{background:white;border:1px solid #ddd;border-radius:5px;overflow:hidden;margin-bottom:24px}
+.contenido{padding:24px}
+.ficha{background:#f4f5f7;padding:15px;border-radius:4px;font-size:14px}
+.fuente{font-size:13px;color:#0055a4}
+.comentario{border-left:4px solid #b22c32;padding-left:15px;font-style:italic}
 </style>
 </head>
 <body>
@@ -52,7 +58,7 @@ footer{background:#142b45;color:white;padding:30px 24px;font-size:13px}
 Regiones por apuntar
 </div>
 <div class="tarjeta">
-<div class="numero">0</div>
+<div class="numero">1</div>
 Apuntadas registradas
 </div>
 <div class="tarjeta">
@@ -63,19 +69,44 @@ Potencial de apuntadas
 
 <section id="archivo">
 <h2>Archivo nacional</h2>
-<div class="grilla">
-<div class="tarjeta">
-<p class="etiqueta">PRÓXIMAMENTE</p>
-<h3>La apuntada de la semana</h3>
-<p>Una imagen vale más que mil anuncios.</p>
+
+<article class="registro">
+<img class="foto" src="kast-001.jpg" alt="Mano extendida sobre un mapa durante una reunión de emergencia">
+<div class="contenido">
+
+<p class="etiqueta">REGISTRO N.º 0001 · PRESIDENCIA</p>
+
+<h2>Apuntado presidencial de emergencia</h2>
+
+<p>En el contexto de una reunión del Comité de Emergencia por la contingencia ambiental en Los Bronces, la cuenta del Presidente José Antonio Kast publica una fotografía de una mano extendida sobre un mapa.</p>
+
+<div class="ficha">
+<strong>Autoridad asociada:</strong> José Antonio Kast<br>
+<strong>Cargo:</strong> Presidente de la República<br>
+<strong>Fecha de publicación:</strong> 29/12/2026<br>
+<strong>Región asociada:</strong> Metropolitana<br>
+<strong>Modalidad:</strong> Mano extendida<br>
+<strong>Soporte:</strong> Mapa impreso<br>
+<strong>Categoría:</strong> Emergencia ambiental
 </div>
+
+<p class="comentario">Cuando la emergencia requiere algo más que un dedo, se despliega la mano completa.</p>
+
+<a class="fuente" href="https://x.com/PresidenteKast/status/2138050032511189094" target="_blank" rel="noopener noreferrer">Ver publicación original en X</a>
+
+</div>
+</article>
+
+<div class="grilla">
 <div class="tarjeta">
 <h3>Ranking nacional</h3>
 <p>¿Quién apunta más en Chile?</p>
+<p class="etiqueta">PRÓXIMAMENTE</p>
 </div>
 <div class="tarjeta">
 <h3>Archivo histórico</h3>
 <p>Gobiernos pasan. Los planos permanecen.</p>
+<p class="etiqueta">EN CONSTRUCCIÓN</p>
 </div>
 </div>
 </section>
@@ -92,4 +123,3 @@ Potencial de apuntadas
 <script src="app.js"></script>
 </body>
 </html>
-
