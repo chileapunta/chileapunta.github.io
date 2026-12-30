@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "destacada": "CL-0003",
   "apuntadas": [
     {
@@ -259,6 +259,39 @@
         "licencia": "No verificada",
         "fecha_revision": "2026-12-30",
         "nota": "Fotografía publicada en la noticia oficial del MOP sin licencia de reutilización ni autor individual identificados. Copia incorporada por excepción editorial expresa, sujeta a revisión y retiro si corresponde.",
+        "copia_en_revision_excepcional": true
+      }
+    },
+    {
+      "id": "CL-0009",
+      "autoridad": "Maisa Rojas",
+      "autor_confirmado": true,
+      "cargo": "Ministra del Medio Ambiente (a la fecha del registro)",
+      "gobierno": "Boric",
+      "region": "Maule",
+      "anio": 2024,
+      "fecha": "29/11/2024 (fecha de la actividad según MMA)",
+      "proyecto": "Declaración del humedal urbano Cajón del Río Claro y Estero Piduco, Talca",
+      "categoria": "Apuntado de cobertura ambiental",
+      "titulo": "Apuntado ecológico colectivo",
+      "tecnica": "Apuntado de cobertura con palma abierta",
+      "soporte": "Plano cartográfico impreso de gran formato, sostenido por participantes",
+      "postura": "De pie, mano extendida sobre el plano",
+      "equipamiento": "Plano desplegado al aire libre",
+      "modalidad": "Apuntado ambiental colaborativo",
+      "descripcion": "En una visita al Parque Río Claro de Talca, la ministra del Medio Ambiente Maisa Rojas encabezó la declaratoria del primer humedal urbano de la comuna. La fotografía difundida por InduAmbiente muestra a la ministra junto a otras personas, con la mano extendida sobre el mapa del sector al borde del río.",
+      "nota_verificacion": "La noticia de InduAmbiente y la del Ministerio del Medio Ambiente están fechadas el 29 de noviembre de 2024. No se han confirmado los metadatos de captura ni la autoría fotográfica individual.",
+      "analisis": "El Departamento Nacional de Apuntología documenta una variante ambiental al aire libre: el plano se sostiene colectivamente, mientras la palma extendida de la autoridad abarca un sector de la representación territorial. El paisaje objeto de la presentación aparece detrás del soporte cartográfico. Una combinación de observación directa, cartografía y coordinación manual, analizada con criterio exclusivamente humorístico.",
+      "comentario": "Apuntado ecológico colectivo, ejecutado al aire libre y con soporte cartográfico de bajo impacto ambiental. Sin atril, sin casco y directamente en el ecosistema.",
+      "imagen": "maisa-rojas-talca-009.jpg",
+      "fuente": "https://www.induambiente.com/actualidad/noticias/cajon-del-rio-claro-y-estero-piduco-primer-humedal-urbano-en-la-comuna-de-talca",
+      "fuente_fecha": "https://mma.gob.cl/ministra-maisa-rojas-declara-el-primer-humedal-urbano-en-la-comuna-de-talca/",
+      "creditos": "Fotografía publicada por InduAmbiente (fotógrafo no identificado)",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-30",
+        "nota": "Fotografía difundida por InduAmbiente sin autor individual ni licencia identificados. Copia incorporada por excepción editorial expresa, sujeta a revisión y retiro si corresponde.",
         "copia_en_revision_excepcional": true
       }
     }
