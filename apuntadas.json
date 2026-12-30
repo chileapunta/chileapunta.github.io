@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "destacada": "CL-0003",
   "apuntadas": [
     {
@@ -194,6 +194,38 @@
         "licencia": "No verificada",
         "fecha_revision": "2026-12-30",
         "nota": "Fotografía publicada en la noticia oficial del MINVU, sin licencia de reutilización ni autor individual identificado. Copia incluida por excepción editorial expresa, sujeta a revisión y retiro si corresponde.",
+        "copia_en_revision_excepcional": true
+      }
+    },
+    {
+      "id": "CL-0007",
+      "autoridad": "Iván Poduje",
+      "autor_confirmado": true,
+      "cargo": "Ministro de Vivienda y Urbanismo (a la fecha del registro)",
+      "gobierno": "Kast",
+      "region": "Biobío",
+      "anio": 2026,
+      "fecha": "27/05/2026 (fecha de la actividad según MINVU)",
+      "proyecto": "Reconstrucción habitacional Ríos de Chile, Penco",
+      "categoria": "Apuntado asistido",
+      "titulo": "Apuntado asistido de precisión",
+      "tecnica": "Índice lateral con inclinación de tronco",
+      "soporte": "Plano impreso sostenido en posición vertical",
+      "postura": "Tronco inclinado hacia el plano y brazo extendido",
+      "equipamiento": "Plano sostenido por dos asistentes",
+      "modalidad": "Apuntado colaborativo",
+      "descripcion": "En el contexto de la presentación de avances del diseño de Ríos de Chile en Penco, la fotografía publicada por el MINVU muestra al ministro Iván Poduje inclinado hacia un plano vertical que sostienen otras dos personas, señalándolo con el dedo índice.",
+      "nota_verificacion": "La noticia oficial fue publicada el 28 de mayo de 2026 y sitúa la actividad en Penco el 27 de mayo. La fecha exacta de captura no está confirmada.",
+      "analisis": "El Departamento Nacional de Apuntología documenta una modalidad de precisión asistida: el soporte cartográfico se mantiene en posición vertical mediante colaboración humana, mientras el operador ministerial inclina el tronco para aproximar el índice al punto de interés. El procedimiento combina coordinación colectiva y precisión digital, en el sentido más literal de la expresión. Clasificación satírica del gesto, no evaluación del proyecto habitacional.",
+      "comentario": "Dos asistentes sostienen el plano. El índice ministerial hace el resto. Una demostración de apuntología colaborativa de alto nivel.",
+      "imagen": "poduje-penco-007.jpg",
+      "fuente": "https://www.minvu.gob.cl/noticia/reconstruccion-ministro-poduje-presento-avance-de-rios-de-chile-y-acelera-plazos-para-iniciar-obras-este-ano/",
+      "creditos": "Publicación oficial del MINVU (fotógrafo no identificado)",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-30",
+        "nota": "Fotografía publicada en la noticia oficial del MINVU sin licencia de reutilización ni autor individual identificados. Copia incorporada como excepción editorial expresa, sujeta a revisión y retiro si corresponde.",
         "copia_en_revision_excepcional": true
       }
     }
