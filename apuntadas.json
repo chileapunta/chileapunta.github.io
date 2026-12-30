@@ -19,7 +19,26 @@
       "imagen": "kast-001.jpg",
       "fuente": "https://x.com/PresidenteKast/status/2138050032511189094",
       "creditos": "Publicación de @PresidenteKast en X"
+    },
+    {
+      "id": "CL-0002",
+      "autoridad": "Martín Arrau",
+      "cargo": "Ministro de Obras Públicas",
+      "gobierno": "Kast",
+      "region": "Metropolitana",
+      "anio": 2026,
+      "fecha": "28/04/2026",
+      "proyecto": "Reunión interministerial MOP - Defensa",
+      "categoria": "Apuntado interministerial",
+      "tecnica": "Dedo índice vertical",
+      "soporte": "Lámina de planificación",
+      "descripcion": "Reunión del ministro de Obras Públicas con el ministro de Defensa y el subsecretario del MOP en Santiago.",
+      "comentario": "Coordinación interministerial con precisión digital. Literalmente digital.",
+      "imagen": "ruta7-002.jpg",
+      "fuente": "https://flic.kr/p/2sa7mSu",
+      "creditos": "Rodrigo Sáenz / Comunicaciones MOP"
     }
   ]
 }
+
 
