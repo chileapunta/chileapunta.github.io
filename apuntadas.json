@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "destacada": "CL-0003",
   "apuntadas": [
     {
@@ -162,6 +162,38 @@
         "licencia": "No verificada",
         "fecha_revision": "2026-12-30",
         "nota": "La noticia identifica la fotografía como cedida, sin indicar fotógrafo ni licencia. Copia incorporada por excepción editorial, no como permiso acreditado; sujeta a revisión y retiro si corresponde.",
+        "copia_en_revision_excepcional": true
+      }
+    },
+    {
+      "id": "CL-0006",
+      "autoridad": "Iván Poduje",
+      "autor_confirmado": true,
+      "cargo": "Ministro de Vivienda y Urbanismo (a la fecha del registro)",
+      "gobierno": "Kast",
+      "region": "Magallanes",
+      "anio": 2026,
+      "fecha": "02/05/2026 (fecha de la actividad)",
+      "proyecto": "Plan Urbano Habitacional Ciudad de los Vientos, Punta Arenas",
+      "categoria": "Apuntado austral",
+      "titulo": "Apuntado austral de precisión",
+      "tecnica": "Índice descendente",
+      "soporte": "Plano urbanístico impreso",
+      "postura": "De pie, brazo hacia el plano, índice extendido",
+      "equipamiento": "Casco de seguridad y parka",
+      "modalidad": "Apuntado de precisión en terreno",
+      "descripcion": "Durante su primera visita a Magallanes, el ministro de Vivienda y Urbanismo recorrió Ciudad de los Vientos, proyecto habitacional de Punta Arenas. La fotografía publicada por el MINVU muestra al ministro señalando con el índice extendido un sector de un plano urbanístico.",
+      "nota_verificacion": "La noticia oficial fue publicada el 4 de mayo de 2026 y fecha la actividad el 2 de mayo. No se conoce el nombre del fotógrafo ni las condiciones de licencia.",
+      "analisis": "El Departamento Nacional de Apuntología incorpora su primera variante austral: una combinación de protección térmica y precisión digital. Mientras el casco cumple su función habitual y la parka resguarda al operador, el índice permanece descubierto y se proyecta hacia el soporte cartográfico. El gesto descendente delimita un punto del proyecto, sin necesidad de recurrir a equipos de apuntado auxiliares. Clasificación satírica, no medición técnica.",
+      "comentario": "Casco, parka austral y dedo índice operativo bajo condiciones climáticas adversas.",
+      "imagen": "poduje-magallanes-006.png",
+      "fuente": "https://www.minvu.gob.cl/noticia/ministro-ivan-poduje-realiza-primera-visita-a-magallanes-con-agenda-enfocada-en-proyectos-habitacionales-y-encuentro-con-familias/",
+      "creditos": "Publicación oficial del MINVU (fotógrafo no identificado)",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-30",
+        "nota": "Fotografía publicada en la noticia oficial del MINVU, sin licencia de reutilización ni autor individual identificado. Copia incluida por excepción editorial expresa, sujeta a revisión y retiro si corresponde.",
         "copia_en_revision_excepcional": true
       }
     }

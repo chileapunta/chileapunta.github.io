@@ -155,7 +155,7 @@ def diagram(a):
     if a.get("gesto_no_confirmado") is True:
         return '<p class="nota">Gesto de señalamiento no confirmado; no se representa un vector de apuntado.</p>'
     t=a.get("tecnica","")
-    variant=("palma" if "Palma" in t else "vertical" if "vertical" in t else "jarra" if "cintura" in t else "horizontal" if "horizontal" in t else "generico")
+    variant=("palma" if "Palma" in t else "vertical" if ("vertical" in t or "descendente" in t) else "jarra" if "cintura" in t else "horizontal" if "horizontal" in t else "generico")
     return f'''<div class="diagram-wrap"><div class="diagram {variant}" aria-hidden="true"><div class="map-plane"></div><div class="gesture-area"></div><div class="gesture-line"></div><div class="gesture-tip"></div></div><div><strong>{e(a.get("tecnica"))}</strong><p class="nota">Esquema conceptual satírico. No es una medición de la fotografía.</p></div></div>'''
 def detail(a):
     title=a["titulo"]+" | ChileApunta"; description=a.get("comentario") or a["titulo"]
