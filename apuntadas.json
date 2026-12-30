@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "destacada": "CL-0003",
   "apuntadas": [
     {
@@ -226,6 +226,39 @@
         "licencia": "No verificada",
         "fecha_revision": "2026-12-30",
         "nota": "Fotografía publicada en la noticia oficial del MINVU sin licencia de reutilización ni autor individual identificados. Copia incorporada como excepción editorial expresa, sujeta a revisión y retiro si corresponde.",
+        "copia_en_revision_excepcional": true
+      }
+    },
+    {
+      "id": "CL-0008",
+      "autoridad": "Louis de Grange",
+      "autor_confirmado": true,
+      "acompanante": "José Antonio Kast",
+      "cargo": "Biministro de Obras Públicas y de Transportes y Telecomunicaciones (a la fecha del registro)",
+      "gobierno": "Kast",
+      "region": "Antofagasta",
+      "anio": 2026,
+      "fecha": "16/12/2026 (fecha de la actividad según MOP)",
+      "proyecto": "Plan Nacional de Bordes Costeros 2026–2030, presentación en Antofagasta",
+      "categoria": "Apuntado de cobertura",
+      "titulo": "Apuntado biministerial de cobertura costera",
+      "tecnica": "Apuntado lateral con palma abierta",
+      "soporte": "Panel de presentación sobre atril",
+      "postura": "De pie, brazo extendido hacia el panel",
+      "equipamiento": "Casco de seguridad en la mano libre",
+      "modalidad": "Apuntado biministerial con observación presidencial",
+      "descripcion": "En la presentación del Plan Nacional de Bordes Costeros 2026–2030 en Antofagasta, la fotografía oficial muestra al biministro Louis de Grange extendiendo una mano hacia un panel sobre atril mientras sostiene un casco con la otra. El presidente José Antonio Kast observa el gesto.",
+      "nota_verificacion": "La noticia oficial del MOP sitúa la actividad el 16 de diciembre de 2026 en Antofagasta. El gesto hacia el panel es visible; su contenido no se distingue porque la fotografía lo muestra desde atrás. No se confirma la fecha exacta de captura por metadatos.",
+      "analisis": "El Departamento Nacional de Apuntología registra una variante biministerial de apuntado de cobertura. La palma abierta amplía el alcance gestual, mientras la mano libre mantiene bajo custodia el casco de seguridad. La presencia presidencial completa la modalidad de observación delegada. Clasificación satírica del gesto, no evaluación del proyecto ni de sus autoridades.",
+      "comentario": "La doble responsabilidad ministerial exige optimizar el gesto. Una mano señala el proyecto mientras la otra sostiene el casco. Dos ministerios, un solo movimiento.",
+      "imagen": "degrange-antofagasta-008.jpg",
+      "fuente": "https://www.mop.gob.cl/mop-presenta-plan-nacional-de-bordes-costeros-que-contempla-una-inversion-de-201-500-millones-y-generara-12-mil-empleos/",
+      "creditos": "Publicación oficial del MOP (fotógrafo no identificado)",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-30",
+        "nota": "Fotografía publicada en la noticia oficial del MOP sin licencia de reutilización ni autor individual identificados. Copia incorporada por excepción editorial expresa, sujeta a revisión y retiro si corresponde.",
         "copia_en_revision_excepcional": true
       }
     }
