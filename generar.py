@@ -35,7 +35,7 @@ def safe_url(s):
 def photo_allowed(a):
     rights=a.get("derechos",{})
     return (rights.get("estado")=="verificada" or
-            (rights.get("estado")=="pendiente" and rights.get("imagen_preexistente_en_revision") is True))
+            (rights.get("estado")=="pendiente" and (rights.get("imagen_preexistente_en_revision") is True or rights.get("copia_en_revision_excepcional") is True)))
 def photo(a,prefix="",large=False):
     name=a.get("imagen","")
     if not name or not photo_allowed(a):
@@ -128,7 +128,7 @@ def ranking():
     return f'<p class="sample">n = {n} de {len(RECORDS)} registros · Autoría del gesto identificada</p><ol class="ranking">{"".join(rows)}</ol><p class="nota">{len(RECORDS)-n} {"registro excluido" if len(RECORDS)-n==1 else "registros excluidos"} por autoría del gesto no identificada. Los empates comparten puesto.</p>'
 def policy():
     return f'''<section id="rectificaciones" class="section"><div class="wrap policy-layout"><div><p class="eyebrow">Criterio editorial</p><h2>Créditos y rectificaciones</h2><p class="section-intro">Reímos del gesto institucional, no evaluamos personas, gobiernos ni el avance de las obras. Diferenciamos antecedentes de análisis satírico y revisamos las atribuciones.</p></div>
-<div class="panel"><h3>Uso de fotografías</h3><p>Priorizamos las fotos de licencia compatible o permiso acreditado. Una fuente oficial no equivale a una licencia. Las imágenes ya incorporadas con licencia pendiente se encuentran en revisión; no incorporamos nuevas copias sin comprobar sus condiciones.</p><p>Si eres titular de derechos o detectas un error, envíanos el código del registro, la fuente y el motivo. Revisaremos la solicitud con prioridad y, cuando corresponda, corregiremos o retiraremos la imagen o la ficha mientras se aclara.</p><a class="btn secundario" href="mailto:{CORREO}?subject=Rectificaci%C3%B3n%20o%20retiro%20-%20ChileApunta">Solicitar rectificación o retiro</a></div></div></section>'''
+<div class="panel"><h3>Uso de fotografías</h3><p>Priorizamos las fotos de licencia compatible o permiso acreditado. Una fuente oficial no equivale a una licencia. Las imágenes con licencia pendiente se muestran excepcionalmente, debidamente identificadas y en revisión. La decisión editorial de incluirlas no equivale a contar con autorización del titular.</p><p>Si eres titular de derechos o detectas un error, envíanos el código del registro, la fuente y el motivo. Revisaremos la solicitud con prioridad y, cuando corresponda, corregiremos o retiraremos la imagen o la ficha mientras se aclara.</p><a class="btn secundario" href="mailto:{CORREO}?subject=Rectificaci%C3%B3n%20o%20retiro%20-%20ChileApunta">Solicitar rectificación o retiro</a></div></div></section>'''
 def home():
     n=len(RECORDS); feature=next((a for a in RECORDS if a["id"]==DATA.get("destacada")),RECORDS[0] if RECORDS else None)
     featured='' if not feature else f'''<article class="feature">{photo_link(feature,large=True)}<div class="photo-credit"><span>{e(feature.get("creditos") or "Crédito por confirmar")}</span><span class="rights-tag {rights_label(feature)[0]}">{rights_label(feature)[1]}</span></div><div class="feature-text"><p class="eyebrow">Apuntada destacada · Selección editorial</p><h2>{e(feature["titulo"])}</h2><p>{e(feature["comentario"])}</p><a href="{path(feature)}">Consultar ficha completa →</a></div></article>'''
@@ -152,6 +152,8 @@ def home():
 <section id="colabora" class="section"><div class="wrap colabora"><div><h2>Colabora con el archivo</h2><p>¿Encontraste una autoridad apuntando? Envíanos la fotografía, su fuente original, crédito y licencia de reutilización, si la conoces. Las contribuciones se revisan antes de publicar.</p></div><a class="btn" href="mailto:{CORREO}?subject=Nueva%20apuntada%20para%20ChileApunta">Enviar una apuntada</a></div></section>
 {policy()}</main>'''+footer()
 def diagram(a):
+    if a.get("gesto_no_confirmado") is True:
+        return '<p class="nota">Gesto de señalamiento no confirmado; no se representa un vector de apuntado.</p>'
     t=a.get("tecnica","")
     variant=("palma" if "Palma" in t else "vertical" if "vertical" in t else "jarra" if "cintura" in t else "horizontal" if "horizontal" in t else "generico")
     return f'''<div class="diagram-wrap"><div class="diagram {variant}" aria-hidden="true"><div class="map-plane"></div><div class="gesture-area"></div><div class="gesture-line"></div><div class="gesture-tip"></div></div><div><strong>{e(a.get("tecnica"))}</strong><p class="nota">Esquema conceptual satírico. No es una medición de la fotografía.</p></div></div>'''

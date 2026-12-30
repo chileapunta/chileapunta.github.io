@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "destacada": "CL-0003",
   "apuntadas": [
     {
@@ -129,6 +129,40 @@
         "fecha_revision": "2026-12-30",
         "nota": "La nota oficial identifica la actividad y fecha de publicación; el autor y la licencia de la fotografía siguen sin verificarse.",
         "imagen_preexistente_en_revision": true
+      }
+    },
+    {
+      "id": "CL-0005",
+      "autoridad": "Rodrigo Böttger",
+      "autor_confirmado": false,
+      "acompanante": "Rodrigo Wainraihgt (alcalde de Puerto Montt)",
+      "cargo": "Seremi de Transportes y Telecomunicaciones de Los Lagos",
+      "gobierno": "Kast",
+      "region": "Los Lagos",
+      "anio": 2026,
+      "fecha": "11/08/2026 (fecha de la noticia)",
+      "proyecto": "Semaforización de Violeta Parra con Víctor Jara, Alerce",
+      "categoria": "Preapuntado de terreno",
+      "titulo": "Preapuntado de coordinación semafórica",
+      "tecnica": "Despliegue cartográfico en terreno",
+      "soporte": "Plano impreso de gran formato",
+      "postura": "De pie, en torno al plano",
+      "equipamiento": "Plano desplegado al aire libre",
+      "modalidad": "Preapuntado colectivo",
+      "descripcion": "Presentación del proyecto de semáforos desarrollado por la UOCT de Los Lagos en Alerce. La noticia documenta la participación del seremi Rodrigo Böttger, el alcalde Rodrigo Wainraihgt y representantes de la comunidad. En la fotografía se observa un grupo reunido ante un plano desplegado.",
+      "nota_verificacion": "La fecha corresponde a la publicación de SoyChile. No se aprecia un señalamiento inequívoco atribuible a Böttger; se registra como autoridad asociada a la actividad y no se incorpora al ranking de ejecutores del gesto.",
+      "analisis": "El Departamento Nacional de Apuntología propone una categoría preliminar: el preapuntado colectivo. Antes de que el índice pueda entrar en servicio, es necesario desplegar el soporte cartográfico y reunir a las instituciones alrededor de él. Aquí el plano sale de la oficina, llega al cruce y cumple la primera etapa del protocolo ficticio: estar disponible para ser apuntado.",
+      "comentario": "Dos Rodrigos, un plano y un cruce. La coordinación comienza por desplegar el papel.",
+      "gesto_no_confirmado": true,
+      "imagen": "bottger-alerce-005.png",
+      "fuente": "https://www.soychile.cl/puerto-montt/sociedad/2026/08/11/960929/invertiran-183-millones-semaforos-alerce.html",
+      "creditos": "Fotografía cedida a SoyChile (autor no identificado)",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-30",
+        "nota": "La noticia identifica la fotografía como cedida, sin indicar fotógrafo ni licencia. Copia incorporada por excepción editorial, no como permiso acreditado; sujeta a revisión y retiro si corresponde.",
+        "copia_en_revision_excepcional": true
       }
     }
   ]
