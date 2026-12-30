@@ -1,3 +1,4 @@
+
 {
   "version": 1,
   "apuntadas": [
@@ -6,30 +7,19 @@
       "autoridad": "José Antonio Kast",
       "cargo": "Presidente de la República",
       "gobierno": "Kast",
-      "region": "Aysén",
+      "region": "Metropolitana",
       "anio": 2026,
-      "fecha": "30/04/2026",
-      "proyecto": "Plan Ruta 7 - Carretera Austral",
-      "categoria": "Apuntada presidencial",
-      "descripcion": "Presentación del proyecto ante el Presidente de la República.",
-      "imagen": "https://prensa.presidencia.cl/lfi-content/uploads/2026/04/image00005_31.jpg",
-      "fuente": "https://prensa.presidencia.cl/fotografia.aspx?id=327283",
-      "creditos": "Prensa Presidencia de Chile"
-    },
-    {
-      "id": "CL-0002",
-      "autoridad": "Martín Arrau",
-      "cargo": "Ministro de Obras Públicas",
-      "gobierno": "Kast",
-      "region": "Aysén",
-      "anio": 2026,
-      "fecha": "30/04/2026",
-      "proyecto": "Plan Ruta 7 - Carretera Austral",
-      "categoria": "Apuntada ministerial",
-      "descripcion": "Presentación del proyecto de conectividad austral.",
-      "imagen": "https://prensa.presidencia.cl/lfi-content/uploads/2026/04/image00011_24.jpg",
-      "fuente": "https://prensa.presidencia.cl/fotografia.aspx?id=327283",
-      "creditos": "Prensa Presidencia de Chile"
+      "fecha": "29/12/2026",
+      "proyecto": "Comité de Emergencia - Los Bronces",
+      "categoria": "Apuntada presidencial de emergencia",
+      "tecnica": "Mano extendida",
+      "soporte": "Mapa impreso",
+      "descripcion": "Mano extendida sobre un mapa durante una reunión del Comité de Emergencia. Identidad de la mano no confirmada.",
+      "comentario": "Cuando la emergencia requiere algo más que un dedo, se despliega la mano completa.",
+      "imagen": "kast-001.jpg",
+      "fuente": "https://x.com/PresidenteKast/status/2138050032511189094",
+      "creditos": "Publicación de @PresidenteKast en X"
     }
   ]
 }
+
