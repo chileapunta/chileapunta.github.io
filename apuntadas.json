@@ -361,6 +361,40 @@
         "fecha_revision": "2026-12-30",
         "nota": "Se conserva sin edición la versión de 653 × 431 píxeles de la fotografía publicada por Presidencia, recuperada del índice de imágenes."
       }
+    },
+    {
+      "id": "CL-0012",
+      "autoridad": "Iván Poduje",
+      "autor_confirmado": true,
+      "acompanante": "Germán Codina (delegado presidencial regional metropolitano, a la fecha del registro)",
+      "cargo": "Ministro de Vivienda y Urbanismo (a la fecha del registro; exministro)",
+      "gobierno": "Kast",
+      "region": "Metropolitana",
+      "anio": 2026,
+      "fecha": "14/07/2026 (fecha de la actividad)",
+      "proyecto": "Plan preventivo operacional de contingencia del MINVU ante sistema frontal",
+      "categoria": "Apuntado instrumental",
+      "titulo": "Apuntado instrumental de precisión meteorológica",
+      "tecnica": "Apuntado con puntero",
+      "soporte": "Mapa de puntos críticos sobre atril",
+      "postura": "Brazo extendido y puntero orientado hacia el mapa",
+      "equipamiento": "Puntero manual y parka roja",
+      "modalidad": "Apuntado preventivo instrumental",
+      "descripcion": "Iván Poduje, entonces ministro de Vivienda y Urbanismo, señala con un instrumento manual un mapa dispuesto sobre un atril durante la presentación del plan preventivo frente al sistema frontal.",
+      "nota_verificacion": "La publicación del MINVU confirma la actividad del 14 de julio de 2026. La fotografía difundida por Radio Agricultura muestra con claridad el gesto instrumental de Poduje. No se ha identificado al fotógrafo individual ni la licencia de reutilización.",
+      "analisis": "El Departamento Nacional de Apuntología documenta el paso del señalamiento manual al instrumental. El brazo ministerial conserva la función de orientación y el puntero amplía su alcance sobre el soporte cartográfico. Clasificación satírica del gesto, no de la preparación ante emergencias.",
+      "comentario": "Cuando el dedo ministerial alcanza su límite, el Estado incorpora tecnología auxiliar. Apuntología de precisión con puntero reglamentario.",
+      "imagen": "poduje-puntero-012.jpg",
+      "fuente": "https://www.radioagricultura.cl/noticias/nacional/poduje-anuncia-plan-de-emergencia-ante-sistema-frontal-revisa-donde-seran-los-22-puntos-criticos_20260714/",
+      "fuente_fecha": "https://www.minvu.gob.cl/noticia/ministro-poduje-informa-sobre-el-plan-preventivo-operacional-de-contingencia-del-minvu-ante-la-llegada-de-sistema-frontal/",
+      "creditos": "Fotografía publicada por Radio Agricultura (fotógrafo no identificado)",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-31",
+        "nota": "Fotografía difundida por Radio Agricultura, sin licencia de reutilización ni autor individual corroborados. Incorporada a solicitud editorial, marcada como copia en revisión y sujeta a retiro si corresponde.",
+        "copia_en_revision_excepcional": true
+      }
     }
   ]
 }
