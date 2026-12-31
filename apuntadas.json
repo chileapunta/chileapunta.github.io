@@ -530,6 +530,40 @@
         "nota": "No se ha corroborado el permiso de reutilización ni el fotógrafo individual. Copia incorporada por decisión editorial excepcional, en revisión y sujeta a rectificación o retiro.",
         "copia_en_revision_excepcional": true
       }
+    },
+    {
+      "id": "CL-0017",
+      "autoridad": "Catalina Parot",
+      "autor_confirmado": false,
+      "acompanante": "Participante de la actividad (identidad no verificada)",
+      "cargo": "Ministra de Bienes Nacionales",
+      "gobierno": "Kast",
+      "region": "Arica y Parinacota",
+      "anio": 2026,
+      "fecha": "19/11/2026 (fecha de la actividad)",
+      "proyecto": "Entrega de terreno fiscal para condominio social en Villa Cotacotani, Arica",
+      "categoria": "Apuntado colaborativo",
+      "titulo": "Apuntado colaborativo de suelo fiscal",
+      "tecnica": "Índice asistente y palma abierta",
+      "soporte": "Lámina urbanística de gran formato",
+      "postura": "Mano abierta de la ministra junto al borde de la lámina",
+      "equipamiento": "Panel cartográfico en terreno",
+      "modalidad": "Apuntado delegado con acompañamiento",
+      "descripcion": "Durante la entrega de un terreno fiscal de 2,61 hectáreas al SERVIU para un condominio social de 128 viviendas en Villa Cotacotani, Catalina Parot observa una lámina urbanística con una mano abierta en su borde, mientras otro participante señala directamente con el índice.",
+      "nota_verificacion": "El comunicado de la Seremi de Bienes Nacionales, difundido por Diario MetricPress el 20 de noviembre de 2026, fecha la actividad el día 19. La ministra está asociada al registro, pero su gesto de señalamiento no es inequívoco: no se contabiliza como ejecutora en el ranking. No se ha confirmado la identidad de quien apunta.",
+      "analisis": "El Departamento Nacional de Apuntología registra una variante colaborativa: un participante aporta la precisión del índice, mientras la autoridad acompaña el despliegue cartográfico con la palma abierta junto al borde. La clasificación describe la composición fotográfica, no la ejecución ni el resultado del proyecto.",
+      "comentario": "El índice pone el punto. La palma ministerial acompaña el despliegue. El suelo fiscal ya tiene coordinación gestual.",
+      "gesto_no_confirmado": true,
+      "imagen": "parot-arica-017.jpg",
+      "fuente": "https://comunicados.metricpress.cl/seremi-bienes-nacionales-ministra-parot-suelo-fiscal-serviu-condominio-social/",
+      "creditos": "Difusión institucional · Seremi de Bienes Nacionales, Arica y Parinacota (fotógrafo no identificado)",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-31",
+        "nota": "Difusión institucional acreditada por la noticia. No se corroboró una licencia de reutilización o permiso del titular. Copia incorporada por decisión editorial excepcional, en revisión y sujeta a rectificación o retiro.",
+        "copia_en_revision_excepcional": true
+      }
     }
   ]
 }
