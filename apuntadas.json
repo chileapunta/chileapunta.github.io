@@ -564,6 +564,39 @@
         "nota": "Difusión institucional acreditada por la noticia. No se corroboró una licencia de reutilización o permiso del titular. Copia incorporada por decisión editorial excepcional, en revisión y sujeta a rectificación o retiro.",
         "copia_en_revision_excepcional": true
       }
+    },
+    {
+      "id": "CL-0018",
+      "autoridad": "Jaime Bellolio",
+      "autor_confirmado": true,
+      "acompanante": "Participante de la visita (identidad no verificada)",
+      "cargo": "Alcalde de Providencia (a la fecha del registro)",
+      "gobierno": "Boric",
+      "region": "Metropolitana",
+      "anio": 2025,
+      "fecha": "05/02/2025 (fecha de publicación y actividad)",
+      "proyecto": "Nuevo Hospital del Salvador e Instituto Nacional de Geriatría",
+      "categoria": "Apuntado coral",
+      "titulo": "Doble apuntada de precisión hospitalaria",
+      "tecnica": "Doble índice descendente",
+      "soporte": "Maqueta arquitectónica bajo cubierta transparente",
+      "postura": "Brazo extendido hacia la maqueta, con señalamiento simultáneo de una acompañante",
+      "equipamiento": "Cascos, chalecos de seguridad y maqueta hospitalaria",
+      "modalidad": "Apuntado coral sobre maqueta",
+      "descripcion": "El alcalde Jaime Bellolio y una participante señalan simultáneamente una maqueta del nuevo Hospital del Salvador y del Instituto Nacional de Geriatría durante una visita a las obras en Providencia.",
+      "nota_verificacion": "La Municipalidad de Providencia publicó la noticia y la galería fotográfica el 5 de febrero de 2025, identificando al alcalde y la visita. Bellolio es reconocible por su casco y posición junto a la maqueta. No se ha confirmado la identidad de la otra persona que señala.",
+      "analisis": "El Departamento Nacional de Apuntología registra dos índices que convergen sobre una misma maqueta hospitalaria. El casco reglamentario y la cubierta transparente completan el dispositivo de coordinación gestual. La clasificación satírica describe la fotografía, no la calidad ni el avance de la infraestructura.",
+      "comentario": "La complejidad hospitalaria exige dos dedos apuntando simultáneamente. La apuntología también salva vidas.",
+      "imagen": "bellolio-hospital-018.jpg",
+      "fuente": "https://biblioteca.providencia.cl/provi/explora/noticias/salud/visita-hospital-salvador",
+      "creditos": "Municipalidad de Providencia (fotógrafo individual no identificado)",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-31",
+        "nota": "Fotografía publicada en la galería municipal. No se corroboró la licencia de reutilización ni permiso del titular. Copia incorporada por decisión editorial excepcional, en revisión y sujeta a rectificación o retiro. Se conserva la versión de 1000 × 667 píxeles recuperada de la fuente.",
+        "copia_en_revision_excepcional": true
+      }
     }
   ]
 }
