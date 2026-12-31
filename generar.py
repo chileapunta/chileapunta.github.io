@@ -75,7 +75,7 @@ def head(title,description,canonical,prefix="",social=""):
 <meta property="og:type" content="website"><meta property="og:locale" content="es_CL"><meta property="og:site_name" content="ChileApunta"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description)}"><meta property="og:url" content="{e(canonical)}">
 {og}
 <meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(description)}">
-<link rel="stylesheet" href="{prefix}estilos.css?v=22">
+<link rel="stylesheet" href="{prefix}estilos.css?v=23">
 <script src="{prefix}app.js?v=21" defer></script>
 </head>'''
 def header(prefix=""):
@@ -149,7 +149,7 @@ def home():
 {''.join(f'<div class="panel"><h3>Apuntadas por {name}</h3><p class="sample">n = {n} registros · Selecciona una categoría para ver sus fichas</p>{bars(key,RECORDS)}</div>' for key,name in [("gobierno","gobierno"),("tecnica","técnica"),("region","región")])}
 </div></div></section>
 <section id="glosario" class="section"><div class="wrap"><p class="eyebrow">Manual de Apuntología Aplicada</p><h2>Glosario apuntológico</h2><p class="section-intro">Clasificación ficticia del gesto cartográfico institucional.</p><dl class="glosario">{''.join(f'<div><dt>{e(t)}</dt><dd>{e(d)}</dd></div>' for t,d in GLOSSARY)}</dl></div></section>
-<section id="colabora" class="section"><div class="wrap colabora"><div class="aporte-intro"><h2>Envía tu apuntada</h2><p>¿Encontraste una autoridad apuntando un plano, mapa o maqueta? Ayúdanos a ampliar el archivo nacional.</p><p class="nota">Comparte un enlace público. Si conoces el crédito de la fotografía, puedes incluirlo en el comentario. Revisamos cada aporte antes de publicar.</p></div><div class="aporte-box"><iframe class="aporte-frame" src="https://script.google.com/macros/s/AKfycbyUs-pbjutbpz5omkAIeZ9rOq5dE9JLDHn9mNCMMBf0QZWjM5Hr9HKadAre2v_ZExLB/exec" title="Formulario de aportes de ChileApunta" loading="lazy"></iframe><p class="aporte-fallback">¿No ves el formulario? <a href="https://script.google.com/macros/s/AKfycbyUs-pbjutbpz5omkAIeZ9rOq5dE9JLDHn9mNCMMBf0QZWjM5Hr9HKadAre2v_ZExLB/exec" target="_blank" rel="noopener noreferrer">Ábrelo en otra pestaña.</a></p></div></div></section>
+<section id="colabora" class="section"><div class="wrap colabora"><div class="aporte-intro"><h2>Envía tu apuntada</h2><p>¿Encontraste una autoridad apuntando un plano, mapa o maqueta? Ayúdanos a ampliar el archivo nacional.</p><p class="nota">Comparte un enlace público. Si conoces el crédito de la fotografía, puedes incluirlo en el comentario. Revisamos cada aporte antes de publicar.</p></div><div class="aporte-box"><p class="aporte-fallback">¿Problemas para visualizar el formulario? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfsP9CpenvzNfxhitZrSYzbYCEP73l3ji4mblm_2DukSfGaTw/viewform" target="_blank" rel="noopener noreferrer">Abrir formulario directamente.</a></p><iframe class="aporte-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSfsP9CpenvzNfxhitZrSYzbYCEP73l3ji4mblm_2DukSfGaTw/viewform?embedded=true" title="Formulario de aportes de ChileApunta" loading="lazy"></iframe></div></div></section>
 {policy()}</main>'''+footer()
 def diagram(a):
     if a.get("gesto_no_confirmado") is True:
@@ -232,4 +232,5 @@ def main():
     render_social()
     print(f"Generados: portada, {len(RECORDS)} fichas y {len(RECORDS)+1} tarjetas sociales.")
 if __name__=="__main__":main()
+
 
