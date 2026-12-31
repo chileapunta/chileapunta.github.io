@@ -395,6 +395,40 @@
         "nota": "Fotografía difundida por Radio Agricultura, sin licencia de reutilización ni autor individual corroborados. Incorporada a solicitud editorial, marcada como copia en revisión y sujeta a retiro si corresponde.",
         "copia_en_revision_excepcional": true
       }
+    },
+    {
+      "id": "CL-0013",
+      "autoridad": "Miguel Vargas",
+      "autor_confirmado": true,
+      "acompanante": "José Antonio Kast (Presidente de la República), Sofía Cid y Martín Arrau",
+      "cargo": "Gobernador regional de Atacama (a la fecha del registro)",
+      "gobierno": "Kast",
+      "region": "Atacama",
+      "anio": 2026,
+      "fecha": "14/05/2026 (fecha de la actividad según Presidencia)",
+      "proyecto": "Reunión de coordinación regional durante la gira presidencial por Atacama",
+      "categoria": "Apuntado delegado",
+      "titulo": "Apuntado regional con supervisión presidencial",
+      "tecnica": "Índice descendente sobre mesa",
+      "soporte": "Láminas cartográficas desplegadas sobre una mesa",
+      "postura": "Tronco inclinado, índice dirigido hacia la lámina",
+      "equipamiento": "Mesa de trabajo y cartografía impresa",
+      "modalidad": "Apuntado regional con observación interinstitucional",
+      "descripcion": "En una reunión de trabajo en Atacama, el gobernador Miguel Vargas señala una lámina sobre una mesa, mientras el presidente José Antonio Kast y otras autoridades observan la documentación cartográfica.",
+      "nota_verificacion": "La galería oficial de Prensa Presidencia identifica la reunión y fecha del 14 de mayo de 2026. El gesto de Vargas es directamente visible. Kast aparece como observador y no se contabiliza como ejecutor de este gesto.",
+      "analisis": "El Departamento Nacional de Apuntología documenta una modalidad de distribución territorial de funciones: el gobernador ejecuta el señalamiento de precisión y las autoridades acompañantes concentran su atención en el soporte. La mesa actúa como plataforma de coordinación gestual. Clasificación satírica, no evaluación de la gestión regional.",
+      "comentario": "La descentralización llega a la apuntología: el gobernador pone el dedo y el presidente supervisa. Las decisiones se toman en la mesa; el dedo, directamente sobre ella.",
+      "imagen": "vargas-atacama-013.jpg",
+      "fuente": "https://prensa.presidencia.cl/fotonoticia.aspx?id=328709",
+      "fuente_fecha": "https://prensa.presidencia.cl/fotografia.aspx?id=328709",
+      "creditos": "Dirección de Prensa, Presidencia de la República de Chile (autor individual no identificado)",
+      "derechos": {
+        "estado": "verificada",
+        "licencia": "Permiso de reproducción sin alteraciones y con cita de la fuente, según condiciones generales de Prensa Presidencia",
+        "url_licencia": "https://prensa.presidencia.cl/fotografia.aspx?id=328175",
+        "fecha_revision": "2026-12-31",
+        "nota": "Se conserva sin edición la versión de 653 × 431 píxeles de la imagen publicada por Presidencia, recuperada del índice de imágenes. Se consigna el crédito institucional."
+      }
     }
   ]
 }
