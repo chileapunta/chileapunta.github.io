@@ -496,6 +496,40 @@
         "nota": "Fotografía publicada por La Tribuna con crédito a Nicolás Maureira. No se ha corroborado permiso de reutilización; copia incorporada por decisión editorial excepcional, en revisión y sujeta a rectificación o retiro.",
         "copia_en_revision_excepcional": true
       }
+    },
+    {
+      "id": "CL-0016",
+      "autoridad": "Tomás Gárate",
+      "autor_confirmado": true,
+      "acompanante": "Jairo Quinteros (seremi de Obras Públicas), Andrea Carrasco (directora regional de Obras Portuarias) y otros asistentes",
+      "cargo": "Alcalde de Puerto Varas (a la fecha del registro)",
+      "gobierno": "Kast",
+      "region": "Los Lagos",
+      "anio": 2026,
+      "fecha": "07/05/2026 (fecha de la actividad)",
+      "proyecto": "Mejoramiento Playa Urbana de Puerto Varas",
+      "categoria": "Apuntado de precisión",
+      "titulo": "Apuntado lacustre de precisión",
+      "tecnica": "Índice descendente",
+      "soporte": "Plano impreso horizontal",
+      "postura": "Tronco levemente inclinado, brazo extendido hacia el plano",
+      "equipamiento": "Parka y plano de obra en terreno",
+      "modalidad": "Apuntado lacustre",
+      "descripcion": "El alcalde Tomás Gárate señala un sector de un plano desplegado frente a un grupo de asistentes, con el lago Llanquihue al fondo, durante la visita relativa al mejoramiento de la playa urbana de Puerto Varas.",
+      "nota_verificacion": "El Heraldo Austral publicó la fotografía el 8 de mayo de 2026 y documentó que la reunión con autoridades regionales se realizó el día anterior. No se ha identificado al fotógrafo individual.",
+      "analisis": "El Departamento Nacional de Apuntología registra una variante lacustre del apuntado de precisión en terreno: la cartografía horizontal concentra la atención de los participantes y el paisaje funciona como referencia territorial. Se clasifica el gesto, no el proyecto ni su ejecución.",
+      "comentario": "Con el lago de fondo y el dedo sobre el plano. Puerto Varas eleva la apuntología a la categoría de atractivo turístico.",
+      "imagen": "garate-costanera-016.jpg",
+      "fuente": "https://www.eha.cl/noticia/local/obras-de-mejoramiento-de-la-costanera-de-puerto-varas-comenzarian-en-junio-proximo",
+      "fuente_fecha": "https://www.eha.cl/noticia/local/obras-de-mejoramiento-de-la-costanera-de-puerto-varas-comenzarian-en-junio-proximo",
+      "creditos": "Fotografía publicada por El Heraldo Austral (fotógrafo no identificado)",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-31",
+        "nota": "No se ha corroborado el permiso de reutilización ni el fotógrafo individual. Copia incorporada por decisión editorial excepcional, en revisión y sujeta a rectificación o retiro.",
+        "copia_en_revision_excepcional": true
+      }
     }
   ]
 }
