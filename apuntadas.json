@@ -462,6 +462,40 @@
         "nota": "Fotografía publicada por ITV Patagonia; no se ha corroborado el permiso de reutilización ni el autor individual. Incorporada por decisión editorial como copia en revisión y sujeta a rectificación o retiro.",
         "copia_en_revision_excepcional": true
       }
+    },
+    {
+      "id": "CL-0015",
+      "autoridad": "Sergio Giacaman",
+      "autor_confirmado": true,
+      "acompanante": "José Pérez Arriagada (alcalde de Los Ángeles) y un participante de la visita",
+      "cargo": "Gobernador regional del Biobío (a la fecha del registro)",
+      "gobierno": "Boric",
+      "region": "Biobío",
+      "anio": 2025,
+      "fecha": "28/02/2025 (fecha de la actividad)",
+      "proyecto": "Normalización y sincronización de semáforos en avenida Vicuña Mackenna, Los Ángeles",
+      "categoria": "Apuntado coral",
+      "titulo": "Apuntado sincronizado de tránsito urbano",
+      "tecnica": "Índice y dedo medio descendentes",
+      "soporte": "Documentación técnica desplegada sobre mesa",
+      "postura": "Brazo descendente, mano sobre la documentación",
+      "equipamiento": "Mesa portátil, documentación impresa y semáforos de fondo",
+      "modalidad": "Apuntado sincronizado",
+      "descripcion": "El gobernador Sergio Giacaman señala con la mano una lámina verde sobre la mesa de revisión, mientras otro participante indica documentos técnicos, durante una inspección de las obras de sincronización de semáforos en Los Ángeles.",
+      "nota_verificacion": "La Tribuna publicó el registro el 1 de marzo de 2025, con crédito a Nicolás Maureira, e identifica la inspección del viernes 28 de febrero en la intersección de avenida Vicuña Mackenna y calle Freire. La categoría se refiere al gesto simultáneo, no al resultado de las obras.",
+      "analisis": "El Departamento Nacional de Apuntología reconoce una variante de apuntado coral en terreno: dos participantes dirigen sus manos hacia la documentación mientras un tercero observa. Los semáforos del entorno proporcionan contexto a la sincronización gestual. Clasificación satírica del gesto y no del proyecto.",
+      "comentario": "Antes de sincronizar los semáforos, hay que sincronizar los dedos. La ingeniería de tránsito alcanza un nuevo nivel de coordinación gestual.",
+      "imagen": "giacaman-semaforos-015.jpg",
+      "fuente": "https://www.latribuna.cl/desarrollo/2025/03/01/obras-de-sincronizacion-de-semaforos-en-avenida-vicuna-mackenna-concluiran-en-enero-de-2026.html",
+      "fuente_fecha": "https://www.latribuna.cl/desarrollo/2025/03/01/obras-de-sincronizacion-de-semaforos-en-avenida-vicuna-mackenna-concluiran-en-enero-de-2026.html",
+      "creditos": "Nicolás Maureira | La Tribuna (crédito publicado en el artículo)",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-31",
+        "nota": "Fotografía publicada por La Tribuna con crédito a Nicolás Maureira. No se ha corroborado permiso de reutilización; copia incorporada por decisión editorial excepcional, en revisión y sujeta a rectificación o retiro.",
+        "copia_en_revision_excepcional": true
+      }
     }
   ]
 }
