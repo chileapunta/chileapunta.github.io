@@ -429,6 +429,39 @@
         "fecha_revision": "2026-12-31",
         "nota": "Se conserva sin edición la versión de 653 × 431 píxeles de la imagen publicada por Presidencia, recuperada del índice de imágenes. Se consigna el crédito institucional."
       }
+    },
+    {
+      "id": "CL-0014",
+      "autoridad": "Jorge Flies",
+      "autor_confirmado": true,
+      "cargo": "Gobernador regional de Magallanes y de la Antártica Chilena (a la fecha del registro)",
+      "gobierno": "Boric",
+      "region": "Magallanes",
+      "anio": 2024,
+      "fecha": "28/08/2024 (fecha de publicación)",
+      "proyecto": "Sondeos de suelo previos a la demolición del ex Hospital Regional de Punta Arenas",
+      "categoria": "Apuntado de cobertura",
+      "titulo": "Apuntología austral con casco reglamentario",
+      "tecnica": "Palma extendida",
+      "soporte": "Fotografía aérea impresa sobre cierre perimetral",
+      "postura": "Brazo extendido y mano abierta frente a la cartografía",
+      "equipamiento": "Casco blanco, abrigo y mapa impreso",
+      "modalidad": "Apuntado austral en terreno",
+      "descripcion": "El gobernador Jorge Flies señala con la mano abierta una imagen aérea del terreno del ex Hospital Regional de Punta Arenas, durante una visita relacionada con los sondeos de suelo previos a su demolición.",
+      "nota_verificacion": "ITV Patagonia difundió la fotografía; El Magallánico documenta la visita del gobernador a los terrenos del ex hospital el 28 de agosto de 2024. No se ha identificado al fotógrafo individual ni corroborado una licencia de reutilización.",
+      "analisis": "El Departamento Nacional de Apuntología registra una variante austral de cobertura cartográfica. El abrigo y el casco complementan el gesto horizontal, ejecutado ante un plano fijado al cierre del recinto. Clasificación satírica del gesto, no del proyecto ni de su avance.",
+      "comentario": "La apuntología llega al extremo sur. Hasta el viento patagónico respeta la mano institucional. Apuntado con casco, abrigo y cartografía de alta latitud.",
+      "imagen": "flies-exhospital-014.jpg",
+      "fuente": "https://www.itvpatagonia.com/noticias/regional/28-08-2024/avanza-la-demolicion-del-ex-hospital-regional-para-nuevos-proyectos-en-punta-arenas/",
+      "fuente_fecha": "https://elmagallanico.com/2024/08/28/comienza-el-sondeo-de-suelo-en-terrenos-del-ex-hospital-para-iniciar-proceso-de-demolicion/",
+      "creditos": "Fotografía publicada por ITV Patagonia (fotógrafo no identificado)",
+      "derechos": {
+        "estado": "pendiente",
+        "licencia": "No verificada",
+        "fecha_revision": "2026-12-31",
+        "nota": "Fotografía publicada por ITV Patagonia; no se ha corroborado el permiso de reutilización ni el autor individual. Incorporada por decisión editorial como copia en revisión y sujeta a rectificación o retiro.",
+        "copia_en_revision_excepcional": true
+      }
     }
   ]
 }
