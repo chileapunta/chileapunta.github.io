@@ -224,12 +224,20 @@ def render_social():
     for a in RECORDS:
         generate(slug(a)+".png",a["titulo"],f'{a["autoridad"]} · {a["anio"]} · {a["tecnica"]}',a["comentario"],a["id"]+" · CLASIFICACIÓN SATÍRICA")
 
+def render_sitemap():
+    """Publica las URL canónicas de la portada y del archivo activo."""
+    urls = [BASE+"/"] + [url(a) for a in RECORDS]
+    entries = "\n".join(f"  <url><loc>{e(u)}</loc></url>" for u in urls)
+    (ROOT/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+entries+'\n</urlset>\n',encoding="utf-8")
+    (ROOT/"robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n",encoding="utf-8")
+
 def main():
     if len({a["id"] for a in RECORDS}) != len(RECORDS): raise ValueError("ID repetido")
     (ROOT/"fichas").mkdir(exist_ok=True)
     (ROOT/"index.html").write_text(home(),encoding="utf-8")
     for a in RECORDS: (ROOT/path(a)).write_text(detail(a),encoding="utf-8")
     render_social()
+    render_sitemap()
     print(f"Generados: portada, {len(RECORDS)} fichas y {len(RECORDS)+1} tarjetas sociales.")
 if __name__=="__main__":main()
 

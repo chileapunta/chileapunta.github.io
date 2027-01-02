@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chileapunta.github.io/sitemap.xml
